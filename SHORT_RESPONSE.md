@@ -20,7 +20,7 @@ What is the difference between a `GET` request and a `POST` request? Provide exa
 
 **Your Answer:**
 
-A `GET` request is a method to request data from the API and if successful, it will return the requested data while a `POST` request is a method to request to create data to be added to the API and if successful, it will return a message saying the requested action was complete. For example, a `GET` request will be used to get recipe details when a recipe card is clicked and have it appear on the website. However, a `POST` request will be used to add specific data that the user submits on a search bar.
+A `GET` request is a method to request data from the API and if successful, it will return the requested data. A `POST` request is a method to request to create data to be added to the API and if successful, it will return a message saying the requested action was complete. For example, a `GET` request will be used to get data of recipe details. However, a `POST` request will be used to get specific data form the recipe details that the user submits on a search bar.
 
 ## Question 3: What is Vite and Why Use It?
 
@@ -28,4 +28,4 @@ What is Vite? What problem does it solve? And are there alternatives?
 
 **Your Answer:**
 
-Vite is a development server for modern web projects. It serves local files over HTTP to avoid CORS errors to maintain the security of the browser. The alternative would be to open the `index.html` file directly in the browser and then use a script tag without `type="module"`. This will also make the order of the functions and files very specific which can lead to potential bugs.
+Vite is a development server for modern web projects. It serves local files over HTTP to avoid CORS errors to maintain the security of the browser. The alternative would be to open the `index.html` file directly in the browser and then use a script tag without `type="module"`. This will also require the order of the functions and files to be very specific which can lead to potential bugs.
